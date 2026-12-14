@@ -37,33 +37,7 @@ My work focuses on bridging statistical machine-learning pipelines with function
 
 ### Featured Engineering Projects
 
-#### 1. Diabetes Risk Prediction System
-*End-to-End Clinical Classification Pipeline & Dual Interactive Dashboards* · [Repository](https://github.com/su92-bsaim-f24-127-hue/Diabetes_prediction)
-
-- **Problem & Solution:** Clinical diabetes screening requires reliable, rapid evaluation of multi-indicator patient health profiles to identify at-risk individuals before symptom onset. This system provides automated, data-driven diabetes risk classification.
-- **Engineering Highlights:**
-  - **High-Precision Model:** Trained a **Support Vector Classifier (SVC)** utilizing an RBF kernel, achieving a verified **94.9% test accuracy** across 100,000 patient records.
-  - **Preprocessing Architecture:** Executed exploratory data analysis, label encoding for demographic variables (`gender`, `smoking_history`), and structured feature scaling across 8 clinical indicators (`HbA1c_level`, `blood_glucose_level`, `bmi`, `hypertension`, `heart_disease`, `age`).
-  - **Dual Deployment Interfaces:** Implemented an exploratory **Streamlit** dashboard (`app.py`) for visual risk diagnosis alongside a lightweight **Flask** web application (`app2.py`) for API-driven prediction.
-  - **Verification & CI:** Full workflow validated in `project.ipynb`; automated smoke tests in `tests/test_smoke.py` run on **GitHub Actions CI**.
-- **Tech Stack:** `Python` · `Scikit-Learn` · `SVC (RBF)` · `Pandas` · `NumPy` · `Streamlit` · `Flask` · `GitHub Actions`
-
----
-
-#### 2. AI Interview Preparation System
-*LLM-Powered Technical Interview Coach & Automated Evaluation Engine* · [Repository](https://github.com/su92-bsaim-f24-127-hue/AI_interview_prepration_system)
-
-- **Problem & Solution:** Aspiring machine learning engineers often lack structured, objective feedback when practicing technical interview questions. This interactive platform simulates real interview drills with instant, quantitative AI critique.
-- **Engineering Highlights:**
-  - **Low-Latency LLM Inference:** Integrated the **Groq Cloud API** running `llama-3.1-8b-instant`, achieving sub-second answer scoring without heavy GPU overhead.
-  - **Strict JSON Evaluation:** Designed system prompt boundaries forcing the model to return typed JSON output grading answers (0-10 score), summarizing strengths, detecting technical gaps, and offering tactical tips.
-  - **Flexible Practice Modes:** Features categorized browsing by topic and difficulty tiers (Easy, Medium, Hard), randomized quiz drills, contextual hints without revealing answers, and CSV dataset uploads with automated schema validation.
-  - **Test Suite & Automation:** Validated test coverage with **Pytest** and continuous integration testing via **GitHub Actions**.
-- **Tech Stack:** `Python` · `Flask` · `Groq Cloud SDK` · `LLaMA 3.1` · `Pandas` · `REST API` · `HTML5 / CSS3` · `Pytest`
-
----
-
-#### 3. AI Tools Zone
+#### 1. AI Tools Zone
 *Curated AI Subscriptions Marketplace & Automated SEO Platform* · [Live Platform](https://aitoolszone.tech/) · [Repository](https://github.com/su92-bsaim-f24-127-hue/ai-tools-zone)
 
 - **Problem & Solution:** Navigating modern AI subscription plans in Pakistan involves localized payment hurdles and fragmented product comparison. AI Tools Zone serves as a centralized digital catalog and direct ordering hub.
@@ -76,7 +50,46 @@ My work focuses on bridging statistical machine-learning pipelines with function
 
 ---
 
-#### 4. Multimodal AI & Computer Vision Labs
+#### 2. VaultManager Pro
+*Enterprise Core Banking Management System* · [Repository](https://github.com/su92-bsaim-f24-127-hue/Vault_Manager_Pro)
+
+- **Problem & Solution:** Core banking operations need transactional integrity, deterministic audit logs, and strict separation between frontline managers and executive administrators. VaultManager Pro connects a lightweight Flask backend directly to Microsoft SQL Server, enforcing business rules at the database layer.
+- **Engineering Highlights:**
+  - **Database-Enforced Business Logic:** Credential validation, cross-account transfers, loan risk evaluation, and anomaly detection implemented as pre-compiled T-SQL stored procedures, functions, and triggers.
+  - **Role-Based Authorization:** Separate Administrator (oversight, account freezing/unfreezing, loan state transitions, transaction auditing) and Manager (customer onboarding, account creation, deposits/withdrawals, transfers, loan origination) workflows.
+  - **Automated Workflows:** Risk-based loan approval tiers based on customer liquidity, trigger-based fraud detection on suspicious withdrawals, and automated end-of-month repayment processing.
+  - **Relational Schema:** Core tables for users, customers, accounts, transactions, and loans, with schema, procedures, and triggers consolidated in `sql_file.sql`.
+- **Tech Stack:** `Python` · `Flask` · `Microsoft SQL Server` · `T-SQL` · `pyodbc` · `HTML5 / CSS3`
+
+---
+
+#### 3. Diabetes Risk Prediction System
+*End-to-End Clinical Classification Pipeline & Dual Interactive Dashboards* · [Repository](https://github.com/su92-bsaim-f24-127-hue/Diabetes_prediction)
+
+- **Problem & Solution:** Clinical diabetes screening requires reliable, rapid evaluation of multi-indicator patient health profiles to identify at-risk individuals before symptom onset. This system provides automated, data-driven diabetes risk classification.
+- **Engineering Highlights:**
+  - **High-Precision Model:** Trained a **Support Vector Classifier (SVC)** utilizing an RBF kernel, achieving a verified **94.9% test accuracy** across 100,000 patient records.
+  - **Preprocessing Architecture:** Executed exploratory data analysis, label encoding for demographic variables (`gender`, `smoking_history`), and structured feature scaling across 8 clinical indicators (`HbA1c_level`, `blood_glucose_level`, `bmi`, `hypertension`, `heart_disease`, `age`).
+  - **Dual Deployment Interfaces:** Implemented an exploratory **Streamlit** dashboard (`app.py`) for visual risk diagnosis alongside a lightweight **Flask** web application (`app2.py`) for API-driven prediction.
+  - **Verification:** Full workflow validated in `project.ipynb`, with automated smoke tests in `tests/test_smoke.py` and **GitHub Actions CI** where configured for the repository.
+- **Tech Stack:** `Python` · `Scikit-Learn` · `SVC (RBF)` · `Pandas` · `NumPy` · `Streamlit` · `Flask` · `GitHub Actions`
+
+---
+
+#### 4. AI Interview Preparation System
+*LLM-Powered Technical Interview Coach & Automated Evaluation Engine* · [Repository](https://github.com/su92-bsaim-f24-127-hue/AI_interview_prepration_system)
+
+- **Problem & Solution:** Aspiring machine learning engineers often lack structured, objective feedback when practicing technical interview questions. This interactive platform simulates real interview drills with instant, quantitative AI critique.
+- **Engineering Highlights:**
+  - **Low-Latency LLM Inference:** Integrated the **Groq Cloud API** running `llama-3.1-8b-instant`, achieving sub-second answer scoring without heavy GPU overhead.
+  - **Strict JSON Evaluation:** Designed system prompt boundaries forcing the model to return typed JSON output grading answers (0-10 score), summarizing strengths, detecting technical gaps, and offering tactical tips.
+  - **Flexible Practice Modes:** Features categorized browsing by topic and difficulty tiers (Easy, Medium, Hard), randomized quiz drills, contextual hints without revealing answers, and CSV dataset uploads with automated schema validation.
+  - **Test Suite & Automation:** **Pytest** test suite included, with **GitHub Actions CI** where configured for the repository.
+- **Tech Stack:** `Python` · `Flask` · `Groq Cloud SDK` · `LLaMA 3.1` · `Pandas` · `REST API` · `HTML5 / CSS3` · `Pytest`
+
+---
+
+#### 5. Multimodal AI & Computer Vision Labs
 *Practical Artificial Intelligence Laboratory Suite (14 Modules)* · [Repository](https://github.com/su92-bsaim-f24-127-hue/Fall25-PAI-Lab)
 
 - **Problem & Solution:** Hands-on university laboratory implementations investigating foundational to modern AI paradigms across 14 modular projects.
@@ -89,7 +102,7 @@ My work focuses on bridging statistical machine-learning pipelines with function
 
 ---
 
-#### 5. Autonomous Reflex & Problem-Solving Agents
+#### 6. Autonomous Reflex & Problem-Solving Agents
 *Foundational AI Agent Architectures & Heuristic Traversals* · [Repository](https://github.com/su92-bsaim-f24-127-hue/-Fall25-AI-Lab-)
 
 - **Problem & Solution:** Implementation of classical intelligent agent designs exploring internal state representations and search heuristics.
@@ -109,7 +122,7 @@ My work focuses on bridging statistical machine-learning pipelines with function
 | **Generative AI & LLMs** | Groq Cloud API, LLaMA 3.1, Prompt Engineering, Structured JSON Schemas, REST Inference |
 | **Backend & Web Engineering** | Python, Flask, Streamlit, RESTful APIs, Jinja2 Templates, Form Validation, Static Site Generators (SSG) |
 | **Data Analysis & Scientific** | Pandas, NumPy, Data Cleaning, Categorical Label Encoding, Feature Selection, Excel/CSV Pipelines |
-| **Developer Tools & CI/CD** | Git, GitHub, GitHub Actions, Pytest, VS Code, Jupyter Notebooks, Windows PowerShell |
+| **Developer Tools & CI/CD** | Git, GitHub, GitHub Actions & Pytest (tests/CI where present in each repository), VS Code, Jupyter Notebooks, Windows PowerShell |
 | **Frontend & Styling** | HTML5, CSS3, Vanilla JavaScript, Responsive Design, Tokyo Night / Slate Aesthetics |
 
 ---
